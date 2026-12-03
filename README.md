@@ -6,4 +6,4 @@
 设置好后，返回 File 就能看到设置的 Mihomo 配置订阅图标，从这里复制就可以带有配置规则的订阅链接了
 PS：如是从 Sub 页面去点击订阅链接的话，还是之前的，需要配置规则的话，就需要从 File 这里去点击复制。
 
-脚本操作链接：https://raw.githubusercontent.com/fscloud666/clash-rule-fscloud/refs/heads/main/fscloud.js
+脚本操作链接：https://raw.githubusercontent.com/fscloud666/flclash-rule-fscloud/refs/heads/main/fscloud.js
